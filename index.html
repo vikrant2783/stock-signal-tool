@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stock Signal Tool — 30 Dec 2026</title>
+<meta name="description" content="Daily stock signals: when to buy, when to sell, stop-loss, how much it has risen and probability estimate. 30 Dec 2026. Not financial advice.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#070b14;color:#e8eefc}
+a{color:#7dd3fc}.wrap{max-width:1180px;margin:auto;padding:20px 16px 40px}
+header{text-align:center;padding:28px 10px 8px}h1{font-size:clamp(30px,6vw,54px);margin:0;letter-spacing:-.03em}
+h1 span{background:linear-gradient(90deg,#22c55e,#38bdf8,#a78bfa);-webkit-background-clip:text;color:transparent}
+.sub{color:#9fb0cc;margin-top:8px}.date{display:inline-block;margin-top:14px;padding:7px 14px;border:1px solid #26365a;border-radius:999px;background:#0d1628;color:#bcd2ff;font-weight:700}
+.tape{overflow:hidden;white-space:nowrap;border-block:1px solid #1c2a47;background:#0a1222;padding:10px 0;color:#8fd3ff;font-weight:700}
+.disc{margin:18px 0;padding:14px 16px;border:1px solid #7c5a12;background:#221a05;color:#ffe2a1;border-radius:14px;line-height:1.55;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,#101a2e,#0a1120);border:1px solid #22345c;border-radius:22px;padding:20px;box-shadow:0 18px 45px #0008}
+.card.hit{border-color:#22c55e88}.card.skip{opacity:.92;border-color:#f59e0b88}
+.top{display:flex;justify-content:space-between;gap:12px}.tick{font-size:34px;font-weight:900;letter-spacing:-.02em}
+.name{color:#9fb0cc;font-size:13px}.price{text-align:right;font-size:26px;font-weight:900;color:#4ade80}
+.price span{display:block;font-size:12px;color:#9fb0cc;font-weight:600}
+.badge{display:inline-block;margin:14px 0 6px;padding:6px 10px;border-radius:999px;background:#123524;color:#86efac;font-size:12px;font-weight:900}
+.skip .badge{background:#3a2a05;color:#fcd34d}.risk .badge{background:#2a1a4a;color:#c4b5fd}
+.stage{color:#bcd2ff;font-size:13px;font-weight:700}
+.ringwrap{display:flex;gap:16px;align-items:center;margin:16px 0}
+.ring{flex:0 0 92px;width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(#22c55e calc(var(--p)*1%),#1e2c49 0);position:relative}
+.ring:before{content:"";position:absolute;inset:9px;border-radius:50%;background:#0b1426}.ring b{position:relative;font-size:21px}
+.lab{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:#7f93b8;font-weight:900;margin-top:8px}
+.ringwrap p{margin:3px 0;line-height:1.45;font-size:14px}.risen{font-size:18px!important;font-weight:900;color:#7dd3fc}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+.box{background:#0a1324;border:1px solid #1e2c49;border-radius:14px;padding:12px}.box span{font-size:12px;font-weight:900;color:#bcd2ff}
+.box p{margin:6px 0 0;font-size:13.5px;line-height:1.5;color:#dbe7ff}
+.box.buy{border-color:#22c55e66}.box.sell{border-color:#38bdf866}.box.stop{border-color:#ef444466}
+h2{margin:34px 0 12px;font-size:26px}table{width:100%;border-collapse:collapse;background:#0a1120;border:1px solid #22345c;border-radius:16px;overflow:hidden;font-size:14px}
+th,td{padding:11px;text-align:left;border-bottom:1px solid #1a2947}th{color:#8fd3ff;background:#0d1830}
+.tablewrap{overflow-x:auto;border-radius:16px}footer{color:#7f93b8;text-align:center;margin-top:24px;font-size:13px}
+</style></head><body>
+<div class="tape">LMT $634.29 &nbsp;•&nbsp; NRG $110.02 &nbsp;•&nbsp; OPEN $1.15 &nbsp;•&nbsp; ARWR $43.41 &nbsp;•&nbsp; REGN $1049.53 &nbsp;•&nbsp; CXDO $4.67</div>
+<div class="wrap">
+<header><h1>Stock <span>Signal Tool</span></h1>
+<div class="sub">Aaj ke Hit Stocks • Moonshot • Catalyst • Diamond • Penny Gem<br>Kab buy karein, kab sell karein, kitna badha hai, kitna badh sakta hai</div>
+<div class="date">📅 30 Dec 2026 &nbsp;•&nbsp; Daily refresh: har weekday subah (ET)</div></header>
+<div class="disc"><b>30 Dec 2026</b> — Disclaimer: Ye page ek rule-based stock tool ki personal opinion hai, <b>financial advice nahi hai</b>. Probability sirf ek estimate hai, <b>koi guarantee nahi</b> ki stock badhega. Prices tool run ke time ke hain, live price alag ho sakta hai. Koi bhi paisa lagane se pehle khud verify karo. Ye tool koi trade nahi karta.</div>
+<section class="cards">
+<article class="card hit">
+ <div class="top"><div><div class="tick">LMT</div><div class="name">Lockheed Martin</div></div>
+ <div class="price">$634.29<span>score 67/100</span></div></div>
+ <div class="badge">STRONG BUY</div>
+ <div class="stage">JUST BREAKING — early entry window</div>
+ <div class="ringwrap"><div class="ring" style="--p:59"><b>59%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>up in 30d ~59%, +10% in 60d ~51%, expected 30d range -11% to +13% (capped 68%, guarantee nahi)</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">+3.2% / +8.4% / +12.5%</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$604.17–$634.29 patient, ya breakout trigger close &gt; $643.59 (asli 60-day high) par pehla hissa; ek saath pura paisa nahi, 2-3 hisso me</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>Target-1 $718.27 (+13%) par 1/3 book; Target-2 $802.26 (+26%) par aur 1/3 book; bacha hua trailing stop (20-day SMA ke neeche close = exit)</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $578.30 = pura exit, behes nahi. Insider selling flip, R6 flag, ya earnings miss+guidance cut par bhi exit</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>30–60 din. 60 din me trigger/target kuch na ho to time-stop — paisa bandha mat rakho</p></div>
+ </div>
+</article>
+<article class="card hit">
+ <div class="top"><div><div class="tick">NRG</div><div class="name">NRG Energy</div></div>
+ <div class="price">$110.02<span>score 64/100</span></div></div>
+ <div class="badge">STRONG BUY</div>
+ <div class="stage">JUST BREAKING — early entry window</div>
+ <div class="ringwrap"><div class="ring" style="--p:59"><b>59%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>up in 30d ~59%, +10% in 60d ~51%, expected 30d range -20% to +23% (capped 68%, guarantee nahi)</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">+2.0% / +17.1% / -2.7%</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$98.03–$110.02 patient, ya price already at its 60-day high $110.02 — koi alag breakout trigger nahi hai; confirmation sirf close &gt;$110.02 hai, aur yahan chase ka risk sabse zyada hai; ek saath pura paisa nahi, 2-3 hisso me</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>Target-1 $129.89 (+18%) par 1/3 book; Target-2 $149.77 (+36%) par aur 1/3 book; bacha hua trailing stop (20-day SMA ke neeche close = exit)</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $96.77 = pura exit, behes nahi. Insider selling flip, R6 flag, ya earnings miss+guidance cut par bhi exit</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>30–60 din. 60 din me trigger/target kuch na ho to time-stop — paisa bandha mat rakho</p></div>
+ </div>
+</article>
+<article class="card risk">
+ <div class="top"><div><div class="tick">OPEN</div><div class="name">Opendoor Technologies</div></div>
+ <div class="price">$1.15<span>score 83/100</span></div></div>
+ <div class="badge">MOONSHOT (HIGH RISK — STRONG BUY nahi)</div>
+ <div class="stage">WATCH — setup incomplete</div>
+ <div class="ringwrap"><div class="ring" style="--p:19"><b>19%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>moon-type move (+50% in ~90d) sirf ~19% — matlab zyada chance hai ye NAHI hoga. Up in 30d ~51% (capped 68%, guarantee nahi)</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">+2.7% / +1.8% / -67.4% — +40%/30d chase rule se bahar hai, isliye eligible hai</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$1.03–$1.15 patient, ya real 60-day high $2.32 Target-1 se bhi upar hai — breakout entry offer nahi hai, sirf patient entry; tiny size, ek hi chhota hissa — average-down karke bada mat karo</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>Target-1 $1.61 (+40%) par 1/3 book karke risk kam karo; Moon target $2.30 (+100%, ~2x) par aur 1/3 book; bacha hua trailing stop (20-day SMA ke neeche close = exit) — moonshot ko lalach me wapas zero mat hone do</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $0.92 = pura exit, behes nahi. Catalyst fail, insider selling flip, R6 flag, ya earnings miss par bhi exit</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>30–90 din. 90 din me catalyst/move kuch na ho to time-stop — dead moonshot me paisa bandha mat rakho</p></div>
+ </div>
+</article>
+<article class="card risk">
+ <div class="top"><div><div class="tick">ARWR</div><div class="name">Arrowhead Pharmaceuticals</div></div>
+ <div class="price">$43.41<span>score 63/100</span></div></div>
+ <div class="badge">CATALYST WATCH (PRE-BREAKOUT, HIGH RISK — STRONG BUY nahi)</div>
+ <div class="stage">NO SETUP</div>
+ <div class="ringwrap"><div class="ring" style="--p:50"><b>50%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>catalyst success ~50% (event-type base rate, guarantee nahi); SMMT-type explosion (+50% in ~90d) sirf ~24% — matlab zyada chance hai explosion NAHI hoga</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">0.6% / -1.8% / -50.2% — explosion se pehle wala shape tabhi hai jab ye run-up chhota ho</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$41.24–$43.41 patient, catalyst se PEHLE sirf tiny hissa; event ke baad gap-up chase bilkul mat karo. real 60-day high $62.75 Target-1 se bhi upar hai — breakout entry offer nahi hai, sirf patient entry</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>catalyst success par pehle tez move me 1/3–1/2 book karke risk khatm karo (Target-1 $65.11 +50% ek reference hai, binary move isse bada bhi ho sakta hai); fail/gap-down par behes nahi, exit</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $36.90 = exit — lekin yaad rakho binary gap stop ke bahut neeche khul sakta hai, isiliye size hi asli protection hai</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>catalyst date tak + kuch din. Date confirm na ho ya catalyst taal jaye to time-stop — dead binary bet me paisa bandha mat rakho</p></div>
+ </div>
+</article>
+<article class="card risk">
+ <div class="top"><div><div class="tick">REGN</div><div class="name">Regeneron</div></div>
+ <div class="price">$1049.53<span>score 61/100</span></div></div>
+ <div class="badge">DIAMOND (JUMP SETUP, HIGH RISK — STRONG BUY nahi)</div>
+ <div class="stage">WATCH — heavy insider selling blocks early label</div>
+ <div class="ringwrap"><div class="ring" style="--p:14"><b>14%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>+20% jump in 30d sirf ~14%; +50% in 90d sirf ~8% — matlab zyada chance hai jump NAHI hoga (guarantee nahi)</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">+1.7% / +10.2% / +25.8% | 60-day high se doori 1.0% | Volume 5d/20d 0.49x</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$1007.55–$1049.53 patient chhota hissa, ya breakout trigger close &gt; $1060.48 (asli 60-day high) par pehla hissa par confirm karke; bina volume wala breakout mat lo</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>Target-1 $1311.91 (+25%) par 1/3–1/2 book karke risk khatm karo; Target-2 $1574.30 (+50%) par aur book; bacha trailing stop (20-day SMA ke neeche close = exit) — jump wale naam wapas bhi utni hi tez girte hain</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $976.06 = pura exit, behes nahi. False breakout (high ke upar jaakar wapas neeche close) par bhi exit</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>5–30 din jump window. 30 din me spark/breakout kuch na ho to time-stop — dead diamond me paisa bandha mat rakho</p></div>
+ </div>
+</article>
+<article class="card risk">
+ <div class="top"><div><div class="tick">CXDO</div><div class="name">Crexendo</div></div>
+ <div class="price">$4.67<span>score 76/100</span></div></div>
+ <div class="badge">PENNY GEM (HIDDEN GEM $1-5, HIGH RISK — STRONG BUY nahi)</div>
+ <div class="stage">WATCH — setup incomplete</div>
+ <div class="ringwrap"><div class="ring" style="--p:53"><b>53%</b></div>
+ <div><div class="lab">Kitna badhega? (probability estimate)</div><p>up in 30d ~53% (capped 68%, guarantee nahi); +30% jump in 60d sirf ~20% — matlab zyada chance hai bada jump NAHI hoga</p>
+ <div class="lab">Kitna badha hai (5 / 30 / 90 din)</div><p class="risen">6.4% / -1.7% / -26.9%</p></div></div>
+ <div class="grid">
+  <div class="box buy"><span>🟢 Kab buy karein</span><p>$4.48–$4.67 patient chhota hissa, ya real 60-day high $6.22 Target-1 se bhi upar hai — breakout entry offer nahi hai, sirf patient entry; ek saath pura paisa nahi, average-down karke bada mat karo</p></div>
+  <div class="box sell"><span>🎯 Kab sell karein</span><p>Target-1 $5.84 (+25%) par 1/3–1/2 book karke risk khatm karo; Target-2 $7.01 (+50%) par aur book; bacha trailing stop (20-day SMA ke neeche close = exit) — penny jump wapas bhi utni hi tez girta hai</p></div>
+  <div class="box stop"><span>🛑 Stop-loss</span><p>close &lt; $4.11 = pura exit, behes nahi. Insider selling flip, R6 flag, dilution offering, ya revenue growth rukne par bhi exit</p></div>
+  <div class="box"><span>⏳ Horizon</span><p>30–90 din. 90 din me catalyst/move kuch na ho to time-stop — dead penny me paisa bandha mat rakho</p></div>
+ </div>
+</article></section>
+<h2>Top-5 Early Candidates</h2>
+<div class="tablewrap"><table><tr><th>Ticker</th><th>Price</th><th>Prob up 30d</th><th>Prob +10% 60d</th><th>Badha hai 5/30/90d</th><th>Expected range 30d</th><th>Stage</th></tr><tr><td><b>LMT</b></td><td>$632.87</td><td>58%</td><td>55%</td><td>+3/+8/+12%</td><td>11% to +13%</td><td>JUST BREAKING — early entry window</td></tr><tr><td><b>GE</b></td><td>$353.30</td><td>54%</td><td>53%</td><td>+2/+9/+1%</td><td>12% to +13%</td><td>WATCH — heavy insider selling blocks early label</td></tr><tr><td><b>NOC</b></td><td>$586.05</td><td>53%</td><td>52%</td><td>+1/+7/+6%</td><td>9% to +10%</td><td>WATCH — heavy insider selling blocks early label</td></tr><tr><td><b>COHR</b></td><td>$250.78</td><td>52%</td><td>51%</td><td>+1/+23/-13%</td><td>38% to +39%</td><td>WATCH — setup incomplete</td></tr><tr><td><b>SANM</b></td><td>$175.90</td><td>50%</td><td>50%</td><td>1/+14/-7%</td><td>28% to +28%</td><td>WATCH — setup incomplete</td></tr></table></div>
+<p style="color:#9fb0cc">Probability 55% se kam ho to woh WATCH hai, buy nahi. STRONG BUY label sirf tab jab saare 9 gates pass hon. FORCED / SKIP matlab aaj saaf naam nahi mila — use lene ka signal mat samjho.</p>
+<div class="disc"><b>30 Dec 2026</b> — Disclaimer: Ye page ek rule-based stock tool ki personal opinion hai, <b>financial advice nahi hai</b>. Probability sirf ek estimate hai, <b>koi guarantee nahi</b> ki stock badhega. Prices tool run ke time ke hain, live price alag ho sakta hai. Koi bhi paisa lagane se pehle khud verify karo. Ye tool koi trade nahi karta.</div>
+<footer>Stock Signal Tool • Updated 30 Dec 2026 • Rule-based signals, no trades placed</footer>
+</div></body></html>
